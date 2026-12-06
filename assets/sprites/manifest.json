@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "character": "baby_batman_3d_knight",
+  "cell_width": 128,
+  "cell_height": 128,
+  "pixel_scale": 2,
+  "palettes": [
+    "classic",
+    "blue_gray",
+    "stealth"
+  ],
+  "cape_variants": [
+    "classic",
+    "long",
+    "short"
+  ],
+  "cape_colors": [
+    "midnight",
+    "royal_blue",
+    "crimson",
+    "charcoal"
+  ],
+  "accessories": [
+    "utility_belt",
+    "teddy_bear",
+    "both",
+    "none"
+  ],
+  "layers": {
+    "cape_back": "cape_back_{cape_variant}_{cape_color}.png",
+    "body": "body_{suit_palette}.png",
+    "accessories": {
+      "utility_belt": [
+        "acc_utility_belt.png"
+      ],
+      "teddy_bear": [
+        "acc_teddy_bear.png"
+      ],
+      "both": [
+        "acc_utility_belt.png",
+        "acc_teddy_bear.png"
+      ],
+      "none": []
+    },
+    "cape_front": "cape_front_{cape_variant}_{cape_color}.png",
+    "fx": "fx_overlay.png"
+  },
+  "states": {
+    "launch": {
+      "row": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false
+    },
+    "idle": {
+      "row": 1,
+      "frames": 6,
+      "fps": 6,
+      "loop": true
+    },
+    "walk": {
+      "row": 2,
+      "frames": 6,
+      "fps": 10,
+      "loop": true
+    },
+    "run": {
+      "row": 3,
+      "frames": 6,
+      "fps": 14,
+      "loop": true
+    },
+    "jump": {
+      "row": 4,
+      "frames": 6,
+      "fps": 12,
+      "loop": false
+    },
+    "sleep": {
+      "row": 5,
+      "frames": 4,
+      "fps": 3,
+      "loop": true
+    },
+    "drag": {
+      "row": 6,
+      "frames": 4,
+      "fps": 10,
+      "loop": true
+    },
+    "happy": {
+      "row": 7,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "surprised": {
+      "row": 8,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    },
+    "batarang": {
+      "row": 9,
+      "frames": 6,
+      "fps": 12,
+      "loop": false
+    },
+    "paused": {
+      "row": 10,
+      "frames": 2,
+      "fps": 2,
+      "loop": true
+    }
+  },
+  "batarang_projectile": {
+    "file": "batarang_spin.png",
+    "cell_width": 48,
+    "cell_height": 48,
+    "pixel_scale": 2,
+    "frames": 8,
+    "fps": 24
+  }
+}
