@@ -15,6 +15,34 @@ Offline 3D-rendered stylized miniature Dark Knight desktop companion for macOS a
   - Windows: `%APPDATA%\BabyBatman\settings.json`
 - **Batarang toss & offline SFX (`FR-09`)**: Occasional click-through spinning Batarang boomerang arc and lightweight bundled WAV sound effects (fully muteable).
 
+## Installation
+
+Pre-built packages do **not** require Python. Use a release artifact from [GitHub Releases](https://github.com/sumit-titare/baby-batman/releases) (or a copy someone shared with you). To build installers yourself, see [Native Packaging (PyInstaller)](#native-packaging-pyinstaller).
+
+### macOS
+
+**Requirements:** macOS with Apple Silicon or Intel (build matches the machine that produced the `.app`).
+
+1. Download **`Baby Batman.app`** (folder bundle) or **`BabyBatman-macOS.dmg`** if provided.
+2. **From a DMG:** Open the disk image, drag **Baby Batman** into **Applications**.
+3. **From a `.app` bundle:** Move **`Baby Batman.app`** into **Applications** (or run it from Downloads).
+4. **First launch (unsigned builds):** macOS Gatekeeper may block the app. **Right-click** the app → **Open** → confirm **Open** (you only need this once).
+5. Baby Batman runs from the **menu bar** (no Dock icon). Use the menu bar icon for Pause, Settings, Hide, and Quit.
+
+Settings are stored at `~/Library/Application Support/BabyBatman/settings.json`.
+
+### Windows
+
+**Requirements:** Windows 10 or 11, 64-bit (`x64`).
+
+1. Download **`BabyBatman.exe`**.
+2. Save it anywhere you like (for example `Downloads`, `C:\Apps\BabyBatman\`, or the Desktop). There is no separate installer wizard—the `.exe` is the app.
+3. Double-click **`BabyBatman.exe`** to start.
+4. **First launch (unsigned builds):** Windows SmartScreen may show “Windows protected your PC.” Click **More info** → **Run anyway**.
+5. Control the companion from the **system tray** (notification area). Use the tray menu for Pause, Settings, Hide, and Quit. Optional “launch at startup” is available from Settings (off by default).
+
+Settings are stored at `%APPDATA%\BabyBatman\settings.json` (paste that path into File Explorer’s address bar).
+
 ## Quick Start (Development)
 
 Requires [`uv`](https://docs.astral.sh/uv/) and Python 3.12.
